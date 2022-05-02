@@ -18,6 +18,13 @@ Most of the registry names consist of "modid:entityname". If you get the registr
 ### `data/modid/epicfight_mobpatch/entityname.json`
 
 
+## **Getting a path of model and animations**
+***
+Model files: https://github.com/Yesssssman/epicfightmod/blob/1.18.2/src/main/java/yesman/epicfight/gameasset/Models.java
+
+Animation files: https://github.com/Yesssssman/epicfightmod/blob/1.18.2/src/main/java/yesman/epicfight/gameasset/Animations.java
+
+
 ## **Adding a features**
 ***
 
