@@ -1,3 +1,5 @@
+# NOTE: This guideline is based on 18.1.7.
+
 ## **Custom entity datapack**
 ***
 
@@ -95,7 +97,7 @@ Below is the simplest example of creating a punching zombie.
 
 `isHumanoid`: determines if the entity is humanoid. humanoid mobs are able to change the animations based on their holding item.
 
-`faction`: the entities having the same faction will not hurt each other by melee attack. the possible values are:`enderman, piglins, wither, neutral, undead, illager, villager`
+`faction`: the entities having the same faction will not hurt each other by melee attack. the allowed values are:`enderman, piglins, wither, neutral, undead, illager, villager`
 
 `attributes`:
 | Key | Feature |
@@ -253,9 +255,9 @@ Below is an example of creating a zombie, wielding the weapon when he holds the 
 
 `humanoid_weapon_motions`: A list of the modified living motions by each weapon category.
 
-`weapon_categories`: A list of weapon categories. Possible values are defined in: https://github.com/Yesssssman/epicfightmod/blob/1.18.2/src/main/java/yesman/epicfight/world/capabilities/item/WeaponCapabilityPresets.java
+`weapon_categories`: A list of weapon categories. Allowed values are defined in: https://github.com/Yesssssman/epicfightmod/blob/1.18.2/src/main/java/yesman/epicfight/world/capabilities/item/WeaponCapabilityPresets.java
 
-`style`: Holding style. Possible values are: `one_hand, two_hand, common`.
+`style`: Holding style. Allowed values are: `one_hand, two_hand, common`.
 
 ## **Disabling animated entity**
 ***
