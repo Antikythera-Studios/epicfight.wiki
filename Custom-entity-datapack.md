@@ -1,4 +1,4 @@
-# NOTE: This guideline is based on 18.1.7.
+# NOTE: This guideline is based on 18.1.11.
 
 ## **Custom entity datapack**
 ***
@@ -88,19 +88,8 @@ Below is the simplest example of creating a punching zombie.
 `model`: the model of the entity.
 
 `renderer`:
-| Key | Feature |
-| ------------- | ------------- |
-| creeper | Flashing effect about to explode |
-| enderman | Enderman based model with glowing eyes |
-| hoglin | Hoglin and Zoglin based model |
-| humanoid | Rendering items in hand and equipping |
-| illager | Illager captain banner on the back |
-| iron_golem | Crackiness effect when health becomes lower |
-| ravager | Ravager based model |
-| spider | Spider based model with glowing eyes |
-| vex | Vex based model |
-| vindicator | Invisible holding item when idle |
-| witch | Witch based model |
+All the entity's registry names that are registered in the code:
+https://github.com/Yesssssman/epicfightmod/blob/1.18.2/src/main/java/yesman/epicfight/client/events/engine/RenderEngine.java
 
 `isHumanoid`: determines if the entity is humanoid. humanoid mobs are able to change the animations based on their holding item.
 
@@ -265,6 +254,21 @@ Below is an example of creating a zombie, wielding the weapon when he holds the 
 `weapon_categories`: A list of weapon categories. Allowed values are defined in: https://github.com/Yesssssman/epicfightmod/blob/1.18.2/src/main/java/yesman/epicfight/world/capabilities/item/WeaponCapabilityPresets.java
 
 `style`: Holding style. Allowed values are: `one_hand, two_hand, common`.
+
+
+## **Using preset**
+***
+
+For the entities that have the same actions from vanilla one, You can use the preset. It is very simple as below.
+
+```JSON
+{
+	"preset": "minecraft:creeper"
+}
+```
+
+You should recognize that this will not work properly if the target entity doesn't share the code from the vanilla one although it is seemingly the same. The allowed values are all the entity's registry names that are registered in the code:
+https://github.com/Yesssssman/epicfightmod/blob/1.18.2/src/main/java/yesman/epicfight/world/capabilities/provider/ProviderEntity.java
 
 ## **Disabling animated entity**
 ***
