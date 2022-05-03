@@ -146,7 +146,7 @@ https://github.com/Yesssssman/epicfightmod/blob/1.18.2/src/main/java/yesman/epic
 | health | Checks the entity's health. | "health": double, "comparator": `enum:(greater_absolute, less_absolute, greater_ratio, less_ratio)` |
 
 
-## **For humanoid mobs**
+## **Changing the attack animation based on the weapon the entity is holding**
 ***
 
 For the humanoid mobs, you can set the different animations set depending on the weapon they're holding. In this case, the format of the "combat_behaviors" is slightly changed. First, you have to check you set the "isHumanoid" value to true.
