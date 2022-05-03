@@ -32,7 +32,7 @@ Below is the simplest example of creating a punching zombie.
 ```JSON
 {
 	"model": "epicfight:entity/biped_old_texture",
-	"renderer": "humanoid",
+	"renderer": "minecraft:zombie",
 	"isHumanoid": false,
 	"faction": "neutral",
 	"attributes": {
@@ -155,7 +155,7 @@ Below is an example of creating a zombie, wielding the weapon when he holds the 
 ```JSON
 {
 	"model": "epicfight:entity/biped_old_texture",
-	"renderer": "humanoid",
+	"renderer": "minecraft:zombie",
 	"isHumanoid": true,
 	"faction": "neutral",
 	"attributes": {
