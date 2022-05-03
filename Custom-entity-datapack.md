@@ -251,7 +251,33 @@ Below is an example of creating a zombie, wielding the weapon when he holds the 
 
 `humanoid_weapon_motions`: A list of the modified living motions by each weapon category.
 
-`weapon_categories`: A list of weapon categories. Allowed values are defined in: https://github.com/Yesssssman/epicfightmod/blob/1.18.2/src/main/java/yesman/epicfight/world/capabilities/item/WeaponCapabilityPresets.java
+`weapon_categories`: A list of weapon categories. Allowed values are defined in here: https://github.com/Yesssssman/epicfightmod/blob/1.18.2/src/main/java/yesman/epicfight/world/capabilities/item/WeaponCapabilityPresets.java
+
+```JAVA
+public static void register() {
+	Map<String, Function<Item, CapabilityItem>> typeEntry = Maps.newHashMap();
+	typeEntry.put("axe", AXE);
+	typeEntry.put("fist", FIST);
+	typeEntry.put("hoe", HOE);
+	typeEntry.put("pickaxe", PICKAXE);
+	typeEntry.put("shovel", SHOVEL);
+	typeEntry.put("sword", SWORD);
+	typeEntry.put("spear", SPEAR);
+	typeEntry.put("greatsword", GREATSWORD);
+	typeEntry.put("katana", KATANA);
+	typeEntry.put("tachi", TACHI);
+	typeEntry.put("longsword", LONGSWORD);
+	typeEntry.put("dagger", DAGGER);
+	typeEntry.put("bow", BOW);
+	typeEntry.put("crossbow", CROSSBOW);
+	typeEntry.put("trident", TRIDENT);
+	typeEntry.put("shield", SHIELD);
+	
+	WeaponCapabilityPresetRegistryEvent weaponCapabilityPresetRegistryEvent = new WeaponCapabilityPresetRegistryEvent(typeEntry);
+	ModLoader.get().postEvent(weaponCapabilityPresetRegistryEvent);
+	weaponCapabilityPresetRegistryEvent.getTypeEntry().forEach(PRESETS::put);
+}
+```
 
 `style`: Holding style. Allowed values are: `one_hand, two_hand, common`.
 
