@@ -1,4 +1,4 @@
-# NOTE: This guideline is based on 18.1.11.
+# Latest update at version: 18.1.11
 
 ## **Custom entity datapack**
 ***
