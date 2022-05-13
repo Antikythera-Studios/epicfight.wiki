@@ -15,7 +15,7 @@ Before you create a JSON file, you should get the registry name of the entity yo
 
 
 Most of the registry names consist of "modid:entityname". If you get the registry name, you can create the JSON file under
-### `data/modid/epicfight_mobpatch/entityname.json`
+`data/modid/epicfight_mobpatch/entityname.json`
 
 
 ## **Getting a path of model and animations**
