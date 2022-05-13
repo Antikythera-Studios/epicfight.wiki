@@ -1,5 +1,3 @@
-# Lastly update at version: 18.1.15
-
 ## **Custom armor resource pack**
 ***
 
