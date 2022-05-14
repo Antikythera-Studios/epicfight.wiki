@@ -17,7 +17,7 @@ In the mod config screen. You can see the "Export Armor Models" button. It will 
 
 ![image](https://user-images.githubusercontent.com/79469058/168339170-1965ad10-eb2a-4ab4-919e-3f5d5b0480fd.png)
 
-## **Alternative way if the first solution doesn't work**
+## **Alternative way if the previous solution doesn't work**
 ***
 
 There are custom armors that not be fixed even when using the debug mode. This is because there are various ways to render the custom armor. You can choose the alternative way at least to make them visible.
