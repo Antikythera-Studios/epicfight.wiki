@@ -164,7 +164,8 @@ Below is an example of creating a zombie, wielding the weapon when he holds the 
 		"impact": 0.5,
 		"armor_negation": 0.0,
 		"max_strikes": 1,
-		"chasing_speed": 1.0
+		"chasing_speed": 1.0,
+                "scale": 1.0
 	},
 	"default_livingmotions": {
 		"idle": "epicfight:biped/living/idle",
