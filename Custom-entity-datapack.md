@@ -39,7 +39,8 @@ Below is the simplest example of creating a punching zombie.
 		"impact": 0.5,
 		"armor_negation": 0.0,
 		"max_strikes": 1,
-		"chasing_speed": 1.0
+		"chasing_speed": 1.0,
+                "scale": 1.0
 	},
 	"default_livingmotions": {
 		"idle": "epicfight:biped/living/idle",
@@ -102,6 +103,7 @@ https://github.com/Yesssssman/epicfightmod/blob/1.18.2/src/main/java/yesman/epic
 | armor_negation | Bypasses the defense point by % |
 | max_strikes | Determines how many entities can hit per one swing |
 | chasing_speed | For melee attack mobs, determines how fast the mob chase the enemy |
+| scale | Determines the size of the entity |
 
 `default_livingmotions`:
 | Key | Feature |
