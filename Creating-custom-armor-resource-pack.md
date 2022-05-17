@@ -47,13 +47,15 @@ For example let's suppose a path is: "assets/minecraft/textures/models/armor/iro
 ## **Giving transparency to the custom armors**
 ***
 
-Some custom armors have a transparency in their texture. You can make them transparent in battle mode by adding these lines.
+Some custom armors have transparency in their texture. You can make them transparent in battle mode by adding these lines.
 
 ```
 {
 	"render_preoperties": {
 		"transparent": true
 	},
-        ...
+        "vertices": {
+                ...
+        }
 }
 ```
