@@ -3,13 +3,13 @@ NOTE: Lastly update at version: 18.1.16
 ## **Custom entity datapack**
 ***
 
-Epic Fight normally doesn't compatible with other mods, especially for the entities. So you have to manually define the entity's model, animations, and other attribute values. This could be achieved by using Datapack.
+Epic Fight isn't normally compatible with other mods, especially with the entities. So you have to manually define the entity's model, animations, and other attribute values. This can be achieved by using Datapack.
 
 
 ## **Creating a JSON file**
 ***
 
-Before you create a JSON file, you should get the registry name of the entity you want to make compatible. In Minecraft, you can see the list of entities registered now by /summon command.
+Before you create a JSON file, you should get the registry name of the entity you want to make compatible. In Minecraft, you can see the list of entities registered now by "/summon" command.
 
 ![image](https://user-images.githubusercontent.com/79469058/166224784-b556e090-4e56-45bd-ad80-ccc33c06d859.png)
 
@@ -18,17 +18,17 @@ Most of the registry names consist of "modid:entityname". If you get the registr
 `data/modid/epicfight_mobpatch/entityname.json`
 
 
-## **Getting a path of model and animations**
+## **Getting a path of models and animations**
 ***
 Model files: https://github.com/Yesssssman/epicfightmod/blob/1.18.2/src/main/java/yesman/epicfight/gameasset/Models.java
 
 Animation files: https://github.com/Yesssssman/epicfightmod/blob/1.18.2/src/main/java/yesman/epicfight/gameasset/Animations.java
 
 
-## **Adding a features**
+## **Adding a feature**
 ***
 
-Below is the simplest example of creating a punching zombie.
+Below is a simple example of creating a punching zombie.
 ```JSON
 {
 	"model": "epicfight:entity/biped_old_texture",
@@ -86,23 +86,23 @@ Below is the simplest example of creating a punching zombie.
 }
 ```
 
-`model`: the model of the entity.
+`model`: The model of the entity. Allowed values are here: https://github.com/Yesssssman/epicfightmod/blob/1.18.2/src/main/java/yesman/epicfight/gameasset/Models.java
 
 `renderer`:
 All the entity's registry names that are registered in the code:
 https://github.com/Yesssssman/epicfightmod/blob/1.18.2/src/main/java/yesman/epicfight/client/events/engine/RenderEngine.java
 
-`isHumanoid`: determines if the entity is humanoid. humanoid mobs are able to change the animations based on their holding item.
+`isHumanoid`: Determines if the entity is humanoid. Humanoid mobs are able to change the animations based on what item they're holding.
 
-`faction`: the entities having the same faction will not hurt each other by melee attack. the allowed values are:`enderman, piglins, wither, neutral, undead, illager, villager`
+`faction`: Entities that have the same faction will not attack each other by melee attack. The allowed values are:`enderman, piglins, wither, neutral, undead, illager, villager`
 
 `attributes`:
 | Key | Feature |
 | ------------- | ------------- |
 | impact | Extends the stun time of attack target |
-| armor_negation | Bypasses the defense point by % |
+| armor_negation | Bypasses defense points by % |
 | max_strikes | Determines how many entities can hit per one swing |
-| chasing_speed | For melee attack mobs, determines how fast the mob chase the enemy |
+| chasing_speed | For melee attack mobs, determines how fast the mob chases the enemy |
 | scale | Determines the size of the entity |
 
 `default_livingmotions`:
@@ -110,10 +110,10 @@ https://github.com/Yesssssman/epicfightmod/blob/1.18.2/src/main/java/yesman/epic
 | ------------- | ------------- |
 | idle | When the entity stays still |
 | walk | When the entity moves |
-| chase | When the entity moves, but has an attack target |
-| fall | When the entity falls affected by the gravity |
-| death | When the entity dead |
-| mount | When the entity riding the other entity |
+| chase | When the entity moves and has a target |
+| fall | When the entity falls because of gravity |
+| death | When the entity dies |
+| mount | When the entity is riding |
 
 `stun_animations`:
 | Key | Feature |
@@ -127,33 +127,33 @@ https://github.com/Yesssssman/epicfightmod/blob/1.18.2/src/main/java/yesman/epic
 | Key | Feature |
 | ------------- | ------------- |
 | weight | The possibility of this behavior is selected. It will be calculated as `(weight/total weight sum)` |
-| canBeInterrupted | Determines if this moving series can be canceled |
-| looping | Determines whether the current behavior should be saved or not when canceled |
+| canBeInterrupted | Determines if this movement series can be canceled |
+| looping | Determines whether the current behavior should be saved when canceled |
 | behaviors | Definition of the conditions and attack animation |
 
 `behaviors`:
 | Key | Feature |
 | ------------- | ------------- |
-| conditions | Conditions to be checked in order to be selected |
+| conditions | Conditions that have to be met to be selected |
 | animation | The animation path |
 
 `conditions`:
 | Key | Feature | Arguments |
 | ------------- | ------------- | ------------- |
-| random_chance | Checks the random value is higher than the given argument | "chance": double |
-| within_eye_height | Checks the Y distance between target and attacker smaller than the attacker's eye height | - |
-| within_distance | Checks the distance between target and attacker within the given arguments | "min": double, "max": double |
-| within_angle | Checks the angle towards the target within the given argument. | "min": double, "max": double |
-| within_angle_horizontal | Checks the Y-axis angle towards the target within the given argument. | "min": double, "max": double |
+| random_chance | Checks if the random value is higher than the given argument | "chance": double |
+| within_eye_height | Checks if the Y distance between target and attacker is smaller than the attacker's eye height | - |
+| within_distance | Checks the distance between target and attacker, if they are within the given arguments | "min": double, "max": double |
+| within_angle | Checks if the angle towards the target is within the given argument. | "min": double, "max": double |
+| within_angle_horizontal | Checks if the Y-axis angle towards the target is within the given argument. | "min": double, "max": double |
 | health | Checks the entity's health. | "health": double, "comparator": `enum:(greater_absolute, less_absolute, greater_ratio, less_ratio)` |
 
 
 ## **Changing the animation based on the weapon the entity is holding**
 ***
 
-For the humanoid mobs, you can set different animation sets depending on the weapon they're holding. In this case, the format of the "combat_behaviors" is slightly changed. First, you have to check you set the "isHumanoid" value to true.
+For the humanoid mobs, you can set different animation sets depending on the weapon they're holding. In this case, the format of the "combat_behaviors" is slightly changed. First, you have to check if you set the "isHumanoid" value to true.
 
-Below is an example of creating a zombie, wielding the weapon when he holds the defined weapons or punching with an empty hand.
+Below is an example of creating a zombie, wielding a swor like a wither skeleton while idle and walking, attacking with a sword, or punching with empty hands.
 ```JSON
 {
 	"model": "epicfight:entity/biped_old_texture",
@@ -252,9 +252,9 @@ Below is an example of creating a zombie, wielding the weapon when he holds the 
 }
 ```
 
-`humanoid_weapon_motions`: A list of the modified living motions by each weapon category.
+`humanoid_weapon_motions`: A list of the modified living motions for each weapon category.
 
-`weapon_categories`: A list of weapon categories. Allowed values are:
+`weapon_categories`: Which weapons should have the same behavior series. Allowed values are:
 
 ```JAVA
 public enum WeaponCategory {
@@ -268,7 +268,7 @@ public enum WeaponCategory {
 ## **Using preset**
 ***
 
-For the entities that have the same actions from vanilla one, You can use the preset. It is very simple as below.
+For the entities that have the same actions from vanilla ones, You can use a preset. It is very simple as shown below.
 
 ```JSON
 {
@@ -276,10 +276,10 @@ For the entities that have the same actions from vanilla one, You can use the pr
 }
 ```
 
-You should recognize that this will not work properly if the target entity doesn't share the code from the vanilla one although it is seemingly the same. The allowed values are all the entity's registry names that are registered in the code:
+You should know that this will not work properly if the target entity doesn't share the code from the vanilla one, although it is seemingly the same. The allowed values are all the entity's registry names that are registered in the code:
 https://github.com/Yesssssman/epicfightmod/blob/1.18.2/src/main/java/yesman/epicfight/world/capabilities/provider/ProviderEntity.java
 
-## **Disabling animated entity**
+## **Disabling an animated entity**
 ***
 
 You also can disable the existing animated entity. It can be done by a simple line.
