@@ -2,8 +2,8 @@
 Only one Dodge skill can be equipped at once.
 
 ## **Roll**
-> <p align="right"><img src="https://user-images.githubusercontent.com/86358160/170022566-5cd888a1-32a1-4f04-a794-77749fa654fb.gif"
-> <p align="left"><img src="https://user-images.githubusercontent.com/86358160/170023546-189f64dd-d3b9-4015-873d-7bbe3bbf8c94.PNG">
+> <p align="right"><img src="https://user-images.githubusercontent.com/86358160/170110337-0a4d6593-943c-4285-8d2e-ed738c4d0fb5.gif"
+> <p align="left"><img src="https://user-images.githubusercontent.com/86358160/170110355-7343199a-1ba8-4c94-9177-270243e108e2.png">
 
 You can roll in all 4 directions by walking and pressing the sneak key.
 
