@@ -113,8 +113,7 @@ This skill will grant you a 30% attack speed boost while using:
 * Katana
 
 ## **Stamina Pilliger**
-
-> <p align="right"><img src="https://user-images.githubusercontent.com/86358160/170115317-e0d1344c-c2d1-4eaa-9a34-154a15325f4b.gif"
+> <p align="right"><img src="https://user-images.githubusercontent.com/86358160/170116902-993247ef-a7df-43c2-bd71-7c2d8feb9fc0.gif"
 > <p align="left"><img src="https://user-images.githubusercontent.com/86358160/170042429-ee20d562-61ad-456e-b7a7-ed39182c38f6.PNG">
 > 
 > GIF is unrelated, just harvesting blood for the blood god.
