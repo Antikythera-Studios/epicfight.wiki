@@ -129,6 +129,7 @@ https://github.com/Yesssssman/epicfightmod/blob/1.18.2/src/main/java/yesman/epic
 | weight | The possibility of this behavior is selected. It will be calculated as `(weight/total weight sum)` |
 | canBeInterrupted | Determines if this movement series can be canceled |
 | looping | Determines whether the current behavior should be saved when canceled |
+| cooldown | Determines how many "ticks" it takes to be used again |
 | behaviors | Definition of the conditions and attack animation |
 
 `behaviors`:
