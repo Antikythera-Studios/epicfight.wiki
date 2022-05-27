@@ -68,7 +68,7 @@ Weapons that can be used with this skill:
 * Katana
 
 ## **Energizing Guard**
-<p align="right"><img src="https://user-images.githubusercontent.com/86358160/170115094-1d964f9f-f98e-487c-9baf-4f98bb2ae331.gif"
+<p align="right"><img src="https://user-images.githubusercontent.com/86358160/170790188-417bd8b9-16a5-47ff-bc2c-4094e4b446e5.gif"
 <p align="left"><img src="https://user-images.githubusercontent.com/86358160/170030471-6abf6252-072f-462f-8f19-44e57ccde75a.PNG">
 
 This skill will reduce the consecutive block penalty, from 0.6 per stack to 0.2.
