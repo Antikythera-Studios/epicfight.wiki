@@ -126,6 +126,10 @@ Duel Wielding: Can be used in the offhand if the same type of weapon is held in 
 
 `max_strikes`: The maximum number of hittable enemies per swing. (base value: 1)
 
+`damage_bonus`: This attribute will increase the damage. (base value: 0.0)
+
+`speed_bonus`: This attribute will increase the attack speed. (base value: 0.0)
+
 ***
 
 
