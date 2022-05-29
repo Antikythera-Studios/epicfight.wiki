@@ -120,11 +120,11 @@ Duel Wielding: Can be used in the offhand if the same type of weapon is held in 
 
 ### The next few attribute values are added to their base values.
 
-`armor_negation`: This percentage won't decrease the total damage by defense points. (base value: 0)
+`armor_negation`: This percentage won't decrease the total damage by defense points. (base value: 0.0)
 
 `impact`: This attribute will increase the total stun time of the hit target. (base value: 0.5)
 
-`max_strikes`: The maximum number of hittable enemies per swing. (base value: 1)
+`max_strikes`: The maximum number of hittable enemies per swing. (base value: 1.0)
 
 `damage_bonus`: This attribute will increase the damage. (base value: 0.0)
 
