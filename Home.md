@@ -1,1 +1,28 @@
-Welcome to the epicfightmod wiki!
+# Welcome to the epicfightmod wiki!
+
+If you have any questions that this Wiki can't answer, feel free to ask us on the discord:
+https://discord.gg/y8cvFcX5Mn
+
+***
+
+### Does the armor of some mod look weird or straight up doesn't show up?
+
+Then this page will help you make a resource pack that permanently fixes those cursed textures: [[Custom armor resource pack|Custom-armor-resource-pack]]
+
+***
+
+### Do you want to have a mob from another mod use the animations of Epic Fight or change the behaviors of existing mobs?
+
+Then this page will show you how to go about making a datapack for changing an entity's AI: [[Custom entity datapack|Custom-entity-datapack]]
+
+***
+
+### Having trouble making a datapack to add compatibility for other mod's weapons/armor?
+
+Here You'll find a step by step tutorial on making a datapack: [[Custom Weapon/Armor datapack|Custom-Weapon-Armor-datapack]]
+
+***
+
+### Have any questions about the skill books?
+
+Then look no further then this page: [[Skill Books|Skill-Books]]
