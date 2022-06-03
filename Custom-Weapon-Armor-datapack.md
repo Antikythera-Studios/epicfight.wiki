@@ -22,7 +22,7 @@ After that edit it and add these lines of code for your datapack to work.
 
 # Making the folder path
 
-You'll need to make a series of folders with the following names. Every folder or file needs to be inside of the last one.
+You'll need to make a series of folders with the following names. Every folder or file needs to be inside the last one.
 
 data -> "modid" -> capabilities -> "type" -> "registrynames".json
 
@@ -33,7 +33,7 @@ From there you'll open the data folder and then there'll be the name, which you'
 
 `type`: Either `weapons` or `armors`
 
-`registrynames`: When you're in game, you can press F3+H to turn on Advanced Tooltips to see the registry name of the item you want to configure.
+`registrynames`: When you're in-game, you can press F3+H to turn on Advanced Tooltips to see the registry name of the item you want to configure.
 > 
 > ![2022-05-29_16 48 36](https://user-images.githubusercontent.com/86358160/170875930-7bae2b88-2aa1-41fe-a59b-5de4027e563f.png)
 > 
@@ -41,7 +41,7 @@ From there you'll open the data folder and then there'll be the name, which you'
 > 
 > ### You'll need to make a txt file with only the outlined text + `.json`
 
-# Creating the Json file
+# Creating the JSON file
 
 ## Weapon file
 
@@ -62,7 +62,7 @@ From there you'll open the data folder and then there'll be the name, which you'
 
 ## one-/two-handed weapon file
 
-> Here's a example of a spear config with both one handend and two handed attrbutes:
+> Here's an example of a spear config with both one-handed and two-handed attributes:
 > 
 > ```JSON
 > {
@@ -86,35 +86,35 @@ From there you'll open the data folder and then there'll be the name, which you'
 
 | Type | Style Info |
 | ---------- | ---------- |
-| axe | One Handed |
-| fist | Duel Wielding |
-| hoe | One Handed |
-| pickaxe | One Handed |
-| shovel | One Handed |
-| sword | Duel Wielding |
-| spear | One Handed/Two Handed |
-| greatsword | Two Handed |
-| katana | Two Handed |
-| tachi | Two Handed |
-| longsword | Two Handed |
-| dagger | Duel Wielding |
-| bow | Two Handed |
-| crossbow | Two Handed |
-| trident | One Handed |
-| shield | Duel Wielding |
+| axe | One-Handed |
+| fist | Dual Wielding |
+| hoe | One-Handed |
+| pickaxe | One-Handed |
+| shovel | One-Handed |
+| sword | Dual Wielding |
+| spear | One-Handed/Two-Handed |
+| greatsword | Two-Handed |
+| katana | Two-Handed |
+| tachi | Two-Handed |
+| longsword | Two-Handed |
+| dagger | Dual Wielding |
+| bow | Two-Handed |
+| crossbow | Two-Handed |
+| trident | One-Handed |
+| shield | Dual Wielding |
 
-One Handed: Can only be used if held in the mainhand.
+One-Handed: Can only be used if held in the main hand.
 
-Two Handed: Can only be used if held in the mainhand and disable the offhand function.
+Two-Handed: Can only be used if held in the main hand and disable the offhand function.
 
-Duel Wielding: Can be used in the offhand if the same type of weapon is held in the mainhand.
+Dual Wielding: Can be used in the offhand if the same type of weapon is held in the main hand.
 
 ***
 
 `attributes`: This decides if the weapon should have different stats when something is held in the off-hand
-* `common`: If the weapon should have the same stats regardless if something is held in the off-hand or if the weapon type has the two handed restriction.
+* `common`: If the weapon should have the same stats regardless of something being held in the off-hand or if the weapon type has the two-handed restriction.
 
-* `one_hand/two_hand`: If the weapon type doesn't have the two handed style, then they can be set to have different stats, when something is held in the off hand or not.
+* `one_hand/two_hand`: If the weapon type doesn't have the two-handed style, then they can be set to have different stats when something is held in the off-hand or not.
 
 ***
 
@@ -135,7 +135,7 @@ Duel Wielding: Can be used in the offhand if the same type of weapon is held in 
 
 ## Armor file
 
-> Here's a simple example of a armor config:
+> Here's a simple example of an armor config:
 > 
 > ```JSON
 > {
@@ -150,8 +150,25 @@ Duel Wielding: Can be used in the offhand if the same type of weapon is held in 
 
 `weight`: This attribute shortens the stun time when hit, but increases the stamina consumption of skills and decreases attack speed. Items with high attack speed will be affected more.
 
+# Finishing up the Datapack
+
+Now what you should have ended up with is:
+* The data folder that contains all the JSON files and other folders like capabilities.
+* The pack.mcmeta file.
+
+### This next step is only necessary if you want to be able to send the datapack.
+
+You don't have to make the datapack a zip, you could just put both the data folder and the pack.mcmeta file in another folder but here's how to do it with 7-Zip.
+
+> First, you'll have to select both the data folder and the pack.mcmeta file.
+> 
+> ![data pack mcdata](https://user-images.githubusercontent.com/86358160/171872228-00816dc2-cf98-4bdc-bddf-a3a7bd1cd9c1.PNG)
+
+Then right-click, go under 7-Zip, and click on `add to "datapack.zip"`.
+
+And that's it, all you'll have to do now is just put the datapack in a world's datapack folder and have fun :)
 ***
 
-## The Youtube Tutorial for thoese who don't want to read
+## The Youtube Tutorial for those who don't want to read
 
 https://www.youtube.com/watch?v=JNpahwjriac&t=33s
