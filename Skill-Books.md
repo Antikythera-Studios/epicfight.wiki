@@ -36,7 +36,7 @@ You can block attacks from the front by pressing the use item key.
 
 While blocking a hit, you get stunned for a short time.
 
-Blocking costs stamina and the higher the impact stat of the blocked weapon is the more stamina is deducted.
+Blocking costs stamina, and the higher the impact stat of the blocked weapon, the more stamina is deducted.
 
 The more you block without pausing the more stamina is consumed for each block (x0.6->x1.2->x1.8...).
 
@@ -98,7 +98,7 @@ If you dodge according to the enemy's attack timing, you will regain the stamina
 <p align="right"><img src="https://user-images.githubusercontent.com/86358160/170115195-b0d52f06-a0d0-411b-92ee-c330ed9cb675.gif"
 <p align="left"><img src="https://user-images.githubusercontent.com/86358160/170035493-825dbaf0-1dfd-4197-bfa2-864688f175c1.PNG">
 
-For each 1%, you will gain a 0.3% attack damage boost and a 0.5% attack speed boost (example: 9/10♡ = 3%+ damage/ 5%+ speed).
+For each 1% of lost health, you will gain a 0.3% attack damage boost and a 0.5% attack speed boost (example: 9/10♡ = 3%+ damage/ 5%+ speed).
 
 This skill won't increase your attack speed by more than 5% (example: 1/10♡ = 27%+ damage/ 5%+ speed).
 
