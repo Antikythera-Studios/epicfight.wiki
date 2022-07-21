@@ -132,6 +132,35 @@ Dual Wielding: Can be used in the offhand if the same type of weapon is held in 
 
 ***
 
+## Resizing collider
+
+You can resize the collider to make it match visually.
+
+> Here's a simple example of an armor config:
+> ```JSON
+> {
+> 	"attributes":
+> 	{
+> 		...
+> 	},
+> 	"collider":
+> 	{
+> 		"number": 3,
+> 		"center": [0.0, 0.0, -1.0],
+> 		"size": [0.5, 0.8, 1.0]
+> 	}
+> }
+> ```
+
+`number`: The number of colliders interpolating between the previous pose and the current. The higher value will enhance the accuracy of collision detection but more overhead will be out there
+
+`center`: The center position of the collider.
+
+`size`: The x, y, and z size of the collider.
+
+It is hard to expect the size of the collider only with the numerical estimation. You can save your time by referring to the presets. Copy the value of the preset and gradually correct the size.
+
+Collider Presets: https://github.com/Yesssssman/epicfightmod/blob/1.18.2/src/main/java/yesman/epicfight/gameasset/ColliderPreset.java
 
 ## Armor file
 
