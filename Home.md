@@ -2,8 +2,8 @@
 
 If you have any questions that this Wiki can't answer, feel free to ask us on the discord:
 https://discord.gg/y8cvFcX5Mn
-
 All guidelines are based on the latest version. So, check your Epicfight version first!
+
 
 ***
 
