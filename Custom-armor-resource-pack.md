@@ -51,7 +51,7 @@ Some custom armors have transparency in their texture. You can make them transpa
 
 ```
 {
-	"render_preoperties": {
+	"render_properties": {
 		"transparent": true
 	},
         "vertices": {
