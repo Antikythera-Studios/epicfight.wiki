@@ -29,3 +29,11 @@ Here You'll find a step by step tutorial on making a datapack: [[Custom Weapon/A
 ### Have any questions about the skill books?
 
 Then look no further then this page: [[Skill Books|Skill-Books]]
+
+***
+
+### Want to create custom animations and new weapon attack cycles ?
+
+Check [placeholder] to learn how to create animations for epic fight and custom weapon attack animations for your custom weapons.
+
+***
