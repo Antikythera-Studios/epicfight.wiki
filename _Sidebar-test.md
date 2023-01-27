@@ -1,6 +1,6 @@
 # Table of Contents
 
-## [[Home|Home]]
+### [[Home|Home]]
 
 <details open>
 <summary>Guides</summary>
@@ -9,3 +9,4 @@
 [[Custom Weapon/Armor datapack|Custom-Weapon-Armor-datapack]] <br>
 [[Skill Books|Skill-Books]]
 </details>
+
