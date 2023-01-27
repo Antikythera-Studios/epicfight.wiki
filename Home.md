@@ -7,7 +7,7 @@
 
 
 **All guidelines are based on the latest version.** So, check your Epicfight version first!<br>  
-Check our socials here ! <br>
+Check our socials here !
 ***
 
 ### Does the armor of some mod look weird or straight up doesn't show up?
