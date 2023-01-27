@@ -6,7 +6,7 @@
 [<a href="url"><img src="https://user-images.githubusercontent.com/77132244/215215507-d6776729-c598-4114-97e5-3cf9f29cf5c4.png" align="left" height="100" width="100" ></a>](https://github.com/Yesssssman/epicfightmod) [<a href="url"><img src="https://user-images.githubusercontent.com/77132244/215216131-e8c1ccef-f982-4675-9ac3-7076111de88d.png" align="left" height="100" width="100" ></a>](https://www.patreon.com/bePatron?u=53051224)
 
 
-**All guidelines are based on the latest version.** So, check your Epicfight version first!<br>  
+**All guidelines are based on the latest version.** So, check your Epicfight version first!<br>  <br>   
 ***
 
 ### Does the armor of some mod look weird or straight up doesn't show up?
