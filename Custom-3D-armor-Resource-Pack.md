@@ -8,8 +8,24 @@ Most of the custom armors are broken in Epic Fight. This is because Epic Fight u
 ### **Fixing 3D armors in blender**
 ***
 Required tools:
-https://www.blockbench.net/ (Optional)https://download.blender.org/release/Blender2.79/
-https://github.com/Yesssssman/blender-json-exporter
+- **[BlockBench](https://www.blockbench.net/) (Optional)**
+* **[Blender 2.79](https://download.blender.org/release/Blender2.79/)**
++ **[Blender Json Exporter](https://github.com/Yesssssman/blender-json-exporter)**
+
+After downloading and installing all three softwares, the first thing you'll want to do is, pick a mod that has an armor set you want to patch, and from there try to recreate the model as accurately as possible. One efficient way you can do this, is usually by looking at the armor in-game and getting the textures from the source code of your desired mod.
+
+ **EXAMPLE:**
+
+<br>![archers_armor](https://user-images.githubusercontent.com/77132244/215155978-874a293e-71ea-4690-adf3-059e45a37ed8.png)
+<br>Above is the texture file for the archers_armor of the Dungeon Gear Mod. Lets take a look how we can re-create this armor only with Blockbench 
+1. Create a Generic Model so we can export it to blender later on. Preferably name the model something you can recognize, for example, *Archers Armor*
+ ![showcase55](https://user-images.githubusercontent.com/77132244/215159597-aac5fdb1-45f1-4084-8f18-50baae9df6f0.jpg)
+2. Make sure you have the CEM Template Loader installed so you can import the vanilla models. (You can download plugins under File/Plugins option)
+3. From there, you'll want to import all vanilla armor models. (You can import the vanilla armor models under Tools/Load CEM Template/Unsupported Entities)
+ ![showcase66](https://user-images.githubusercontent.com/77132244/215161290-8ecb58ec-55e3-4297-8f46-48551a0769d7.jpg)
+
+
+
 
 ### **Making visually flawless armor by using armor debugging mode**
 ***
