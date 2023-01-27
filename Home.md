@@ -10,7 +10,7 @@ https://discord.gg/y8cvFcX5Mn
 
 ### Does the armor of some mod look weird or straight up doesn't show up?
 
-Then this page will help you make a resource pack that permanently fixes those cursed textures: [[Custom armor resource pack|Custom-armor-resource-pack]]
+Then this page will help you make a resource pack that permanently fixes those cursed textures: [[Custom 3D armor Resource Pack|Custom-3D-armor-Resource-Pack]]
 
 ***
 
