@@ -1,5 +1,7 @@
 # Table of Contents
 
+## [[Home|Home]]
+
 <details open>
 <summary>Guides</summary>
 [[Custom 3D armor Resource Pack|Custom-3D-armor-Resource-Pack]] <br>
