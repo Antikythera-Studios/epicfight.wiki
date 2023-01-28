@@ -1,5 +1,4 @@
 # **3D armor & Texture rendering issues**
-***
 
 Most of the custom armors are broken in Epic Fight. This is because Epic Fight uses its own model, not only for entities but also for armors. Luckily, Epic Fight has a model generation algorithm based on the custom armors but sometimes it changes them in a bad way. This is the guideline for mod pack makers to make custom armor visually flawless without having to tweak our source code. Here are a list of possible solutions for fixing 3D armors:
 
