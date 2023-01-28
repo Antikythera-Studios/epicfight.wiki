@@ -19,14 +19,16 @@ After downloading and installing all three softwares, the first thing you'll wan
 
 <br>![archers_armor](https://user-images.githubusercontent.com/77132244/215155978-874a293e-71ea-4690-adf3-059e45a37ed8.png)
 <br>Above is the texture file for the archers_armor of the Dungeon Gear Mod. Lets take a look how we can re-create this armor only with Blockbench 
-1. Create a Generic Model so we can export it to blender later on. Preferably name the model something you can recognize, for example, *Archers Armor*
+1. Create a Generic Model so we can export it to blender later on. Preferably name the model something you can recognize, for example, *Archer's Armor*.
  ![showcase55](https://user-images.githubusercontent.com/77132244/215159597-aac5fdb1-45f1-4084-8f18-50baae9df6f0.jpg)
-2. Make sure you have the CEM Template Loader installed so you can import the vanilla models. (You can download plugins under File/Plugins option)
-3. From there, you'll want to import all vanilla armor models. (You can import the vanilla armor models under Tools/Load CEM Template/Unsupported Entities)
+2. Make sure you have the CEM Template Loader installed so you can import the vanilla models. (You can download plugins under File/Plugins option).
+3. From there, you'll want to import all vanilla armor models. (You can import the vanilla armor models under Tools/Load CEM Template/Unsupported Entities).
  ![showcase66](https://user-images.githubusercontent.com/77132244/215161290-8ecb58ec-55e3-4297-8f46-48551a0769d7.jpg)
-4. Import the textures, and change the texture size on the project to the same one as the texture. (Tip: You can apply the textures on the model by dragging and dropping it on each armor part group)
+4. Import the textures, and change the texture size on the project to the same one as the texture. (Tip: You can apply the textures on the model by dragging and dropping it on each armor part group).
  ![showcase77](https://user-images.githubusercontent.com/77132244/215230534-6eb84ed6-1afb-4a44-bdf2-3ef98bfccdc6.jpg)
-
+5. Now, fix the textures until they are in the correct order and look like the original model.
+6. After organizing the textures, press "ctrl + A", and make sure all textures are being used. If you miss any textures, that means you model needs more adjustments and so you'll need to add in extra pieces to the armor. In our case, the Archer's Armor has an extra part to its hat so we'll need to add in a cube and try to guess its rotation, scale and position based on the in-game armor added by Dungeon's gear and the texture size.
+![showcase88](https://user-images.githubusercontent.com/77132244/215236925-8fcf459a-e972-4f2d-b43d-65667ce39e1e.jpg)
 
 
 
