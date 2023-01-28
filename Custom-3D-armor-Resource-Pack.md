@@ -7,12 +7,16 @@ Most of the custom armors are broken in Epic Fight. This is because Epic Fight u
 
 ### **Fixing 3D armors in blender**
 ***
+
 Required tools:
 - **[BlockBench](https://www.blockbench.net/) (Optional)**
 * **[Blender 2.79](https://download.blender.org/release/Blender2.79/)**
 + **[Blender Json Exporter](https://github.com/Yesssssman/blender-json-exporter)**
+- **[Blender Armor Files](https://drive.google.com/file/d/15xYnpmkmlJaEnw3Y7bykpqmjx1Rr9Koh/view?usp=share_link)**
 
-## Remaking armors in Blockbench
+
+
+## 💡 Remaking armors in Blockbench
 After downloading and installing all three softwares, the first thing you'll want to do is, pick a mod that has an armor set you want to patch, and from there try to recreate the model as accurately as possible. One efficient way you can do this, is usually by looking at the armor in-game and getting the textures from the source code of your desired mod.
 
  **EXAMPLE:**
@@ -30,7 +34,22 @@ After downloading and installing all three softwares, the first thing you'll wan
 6. After organizing the textures, press "ctrl + A", and make sure all textures are being used. If you miss any textures, that means you model needs more adjustments and so you'll need to add in extra pieces to the armor. In our case, the Archer's Armor has an extra part to its hat so we'll need to add in a cube and try to guess its rotation, scale and position based on the in-game armor added by Dungeon's gear and the texture size.
 <a href="url"><img src="https://user-images.githubusercontent.com/77132244/215236925-8fcf459a-e972-4f2d-b43d-65667ce39e1e.jpg" align="center" ></a>
 7. As you can see, after a few changes, we got our model to look like the original one, and now we are ready to move on to blender and to patching each individual part. 
-![image](https://user-images.githubusercontent.com/77132244/215238157-3ddd8369-6f04-48f5-8d95-0623d833b3be.png)
+![image](https://user-images.githubusercontent.com/77132244/215238157-3ddd8369-6f04-48f5-8d95-0623d833b3be.png)  
+8. Now when exporting you armor file, be sure to export it as a .obj, because that's what we'll be using inside blender.
+
+## 💡 Weight Paint and Blender basics
+1. First, open blender, go to file/import/Wavefront (.obj), and import your armor file you've just created in blockbench.
+2. After this, select one armor part to patch, in our case we'll be patching the head layer part to patch fist. So we'll select every cube and part that composes the helmet for the archer's armor. For us, the "head" and "headback.001" are the parts that make up for the helmet so we'll select both and press "ctrl + j" to join all of the parts into one single model.  
+Select  
+![image](https://user-images.githubusercontent.com/77132244/215290753-d88f7ed2-a32b-43bc-9e33-a35c273d04b9.png)  
+Join  
+![image](https://user-images.githubusercontent.com/77132244/215290768-f91985a4-31a5-4606-bd25-91b150ba0119.png)  
+_(In these screenshots all the other armor parts are hidden)_
+3. 
+
+
+
+
 
 
 ### **Making visually flawless armor by using armor debugging mode**
