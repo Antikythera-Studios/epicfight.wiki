@@ -38,7 +38,7 @@ After downloading and installing all three softwares, the first thing you'll wan
 8. Now when exporting you armor file, be sure to export it as a .obj, because that's what we'll be using inside blender.
 
 ## 💡 Weight Paint and Vertex Correction
-Go to [] for Tips, Tricks and Fixes in how to use Blender
+Go to [[Blender Guide|Blender Basics and Tips and Tricks]] for Tips, Tricks and Fixes in how to use Blender
 
 1. First, open blender, go to file/import/Wavefront (.obj), and import your armor file you've just created in blockbench.
 2. After this, select one armor part to patch, in our case we'll be patching the head layer part to patch fist. So we'll select every cube and part that composes the helmet for the archer's armor. For us, the "head" and "headback.001" are the parts that make up for the helmet so we'll select both and press "ctrl + j" to join all of the parts into one single model _(TIP: You'll want to be in object mode)_.  
