@@ -12,6 +12,7 @@ Required tools:
 * **[Blender 2.79](https://download.blender.org/release/Blender2.79/)**
 + **[Blender Json Exporter](https://github.com/Yesssssman/blender-json-exporter)**
 
+## Remaking armors in Blockbench
 After downloading and installing all three softwares, the first thing you'll want to do is, pick a mod that has an armor set you want to patch, and from there try to recreate the model as accurately as possible. One efficient way you can do this, is usually by looking at the armor in-game and getting the textures from the source code of your desired mod.
 
  **EXAMPLE:**
@@ -23,6 +24,8 @@ After downloading and installing all three softwares, the first thing you'll wan
 2. Make sure you have the CEM Template Loader installed so you can import the vanilla models. (You can download plugins under File/Plugins option)
 3. From there, you'll want to import all vanilla armor models. (You can import the vanilla armor models under Tools/Load CEM Template/Unsupported Entities)
  ![showcase66](https://user-images.githubusercontent.com/77132244/215161290-8ecb58ec-55e3-4297-8f46-48551a0769d7.jpg)
+4. Import the textures, and change the texture size on the project to the same one as the texture. (Tip: You can apply the textures on the model by dragging and dropping it on each armor part group)
+ ![showcase77](https://user-images.githubusercontent.com/77132244/215230534-6eb84ed6-1afb-4a44-bdf2-3ef98bfccdc6.jpg)
 
 
 
