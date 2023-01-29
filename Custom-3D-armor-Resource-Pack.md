@@ -43,11 +43,11 @@ Go to [[Blender Guide|Blender Basics and Tips and Tricks]] for Tips, Tricks and 
 2. After this, select one armor part to patch, in our case we'll be patching the head layer part to patch fist. So we'll select every cube and part that composes the helmet for the archer's armor. For us, the "head" and "headback.001" are the parts that make up for the helmet so we'll select both and press "ctrl + j" to join all of the parts into one single model _(TIP: You'll want to be in object mode)_.  
 **Select**  
 ![image](https://user-images.githubusercontent.com/77132244/215290753-d88f7ed2-a32b-43bc-9e33-a35c273d04b9.png)  
-**Join** _(Feel free to rename the new joined model the armor part it corresponds to, in our case i later renamed it "Helmet")_  
+**Join** _(Feel free to rename the new joined model the armor part it corresponds to, in our case i later renamed it "Helmet")_.  
 ![image](https://user-images.githubusercontent.com/77132244/215290768-f91985a4-31a5-4606-bd25-91b150ba0119.png)  
 _(In these screenshots all the other armor parts are hidden)_
-3. 
-
+3. In object mode, correct the import rotation, and postion by clicking _"alt + r"_ & _"alt + g"_.
+4. On edit mode, rotate the model and correct its position to the original location before you reset the rot/pos on object mode.
 
 
 
