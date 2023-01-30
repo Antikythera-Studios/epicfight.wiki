@@ -1,7 +1,7 @@
 # Welcome to the Epic Fight wiki
 
 
-[<a href="url"><img src="https://user-images.githubusercontent.com/77132244/215213411-8aaac966-d003-451b-8ecb-8931f174bb6c.png" align="left" height="100" width="100" ></a>](https://discord.gg/y8cvFcX5Mn) [<a href="url"><img src="https://user-images.githubusercontent.com/77132244/215212189-8cc55d7f-d725-4369-8dc2-79855ddbb7ba.png" align="left" height="100" width="100" ></a>](https://www.curseforge.com/minecraft/mc-mods/epic-fight-mod)
+[<a href="url"><img src="https://user-images.githubusercontent.com/77132244/215569809-72b0b590-3170-423c-8ff2-83b1ce115245.png" align="left" height="100" width="100" ></a>](https://discord.gg/y8cvFcX5Mn) [<a href="url"><img src="https://user-images.githubusercontent.com/77132244/215212189-8cc55d7f-d725-4369-8dc2-79855ddbb7ba.png" align="left" height="100" width="100" ></a>](https://www.curseforge.com/minecraft/mc-mods/epic-fight-mod)
 [<a href="url"><img src="https://user-images.githubusercontent.com/77132244/215214108-fe73677c-896d-4d00-8088-995f9ea41f9e.png" align="left" height="100" width="100" ></a>](https://www.youtube.com/channel/UC_3xgcAeOdYQZO-BcV9g38g)
 [<a href="url"><img src="https://user-images.githubusercontent.com/77132244/215215507-d6776729-c598-4114-97e5-3cf9f29cf5c4.png" align="left" height="100" width="100" ></a>](https://github.com/Yesssssman/epicfightmod) [<a href="url"><img src="https://user-images.githubusercontent.com/77132244/215216131-e8c1ccef-f982-4675-9ac3-7076111de88d.png" align="left" height="100" width="100" ></a>](https://www.patreon.com/bePatron?u=53051224)
 
