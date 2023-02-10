@@ -1,3 +1,7 @@
+Be ware that these solutions may not be as effective as manually patching armors in blender. These tools are mainly for modpack and mod developers to test their armor. If you want to properly patch armors and make sure they work in-game, go to
+
+
+
 ### **Making visually flawless armor by using armor debugging mode**
 ***
 In Minecraft, you can enable the armor debugging mode by pressing F3+Y. This will create an armor model for every frame to check the result of the model generation algorithm. But it could drop the fps seriously, so I don't recommend turning on this function in normal situations.
