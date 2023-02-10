@@ -12,7 +12,9 @@ Required tools:
 
 
 
-## 💡 Remaking armors in Blockbench
+## 💡 Remaking armors in Blockbench (Optional)
+You don't need to remake the armor in blockbench as long as you have the official armor files for the mod you want to patch.
+
 After downloading and installing all three softwares, the first thing you'll want to do is, pick a mod that has an armor set you want to patch, and from there try to recreate the model as accurately as possible. One efficient way you can do this, is usually by looking at the armor in-game and getting the textures from the source code of your desired mod.
 
  **EXAMPLE:**
