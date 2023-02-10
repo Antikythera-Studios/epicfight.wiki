@@ -4,7 +4,6 @@ Most of the custom armors are broken in Epic Fight. This is because Epic Fight u
 
 ❗️ (be ware that some methods may not be as effective as others, so make sure to try all of them before asking for support on our discord server) ❗️
 
-### **Fixing 3D armors in blender**
 ***
 
 Required tools:
