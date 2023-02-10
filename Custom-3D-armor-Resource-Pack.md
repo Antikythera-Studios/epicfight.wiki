@@ -78,16 +78,27 @@ Now that you've patched yourt models you'll want to export your work and apply t
 5. Click Export to Json Minecraft after you are done.  
 ![image](https://user-images.githubusercontent.com/77132244/218180246-7c04c4ad-ad96-4361-b43a-3ff434de419d.png)
 6. Now go to your game, select resourcepacks, and inside the resourcepacks folder, create a new folder. Inside it, you can create your pack.mcmeta like so: 
+### Making the pack.mcmeta file
 
+First, you'll need to create a pack.mcmeta by making a normal txt file and renaming it to pack.mcmeta (make sure filename extensions are turned on).
 
-```
+After that edit it and add these lines of code for your datapack to work.
+```JSON
 {
-  "pack": {
-    "description": "Insert your description here",
-    "pack_format": ?
-  }
+	"pack":{
+		"pack_format":6,
+		"description":"A short description on your pack"
+		}
 }
 ```
+
+### pack_format Values
+
+| Version | Value |
+| ------------- | ------------- |
+| 1.16.2–1.16.5 | 6 |
+| 1.17.x | 7 |
+| 1.18.2 | 9 |
 
 
 Congratulations, you've successfully patched your armor.
