@@ -1,4 +1,4 @@
-Be ware that these solutions may not be as effective as manually patching armors in blender. These tools are mainly for modpack and mod developers to test their armor. If you want to properly patch armors and make sure they work in-game, go to [[Custom 3D armor Resource Pack|Custom-3D-armor-Resource-Pack]]
+Be ware that these solutions may not be as effective as manually patching armors in blender. These tools are mainly for modpack and mod developers to test their armor. If you want to properly patch armors and make sure they work in-game, go to _**[[Custom 3D armor Resource Pack|Custom-3D-armor-Resource-Pack]]**_  
 
 
 
