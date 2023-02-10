@@ -110,4 +110,4 @@ You'll need to make a series of folders with the following names. Every folder o
 🎉 **Congratulations, you've successfully patched your armor.** 🎉
 
 
-A few easier solutions for armor patching here: 
+A few easier solutions for armor patching here: [[Other solutions for 3D armor glitches|Other solutions for 3D armor glitches]]
