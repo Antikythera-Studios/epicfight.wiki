@@ -5,7 +5,6 @@
 <details open>
 <summary>Guides</summary>
 <details open>
-<summary>[[Custom 3D armor Resource Pack|Custom-3D-armor-Resource-Pack]]</summary>
 [[Other solutions for 3D armor glitches|Other solutions for 3D armor glitches]] <br>
 [[Blender Basics and Tips and Tricks|Blender Basics and Tips and Tricks]]
 </details>
