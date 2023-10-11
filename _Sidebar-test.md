@@ -3,7 +3,6 @@
 ### [[Home|Home]]
 
 <details open>
-<summary>Guides</summary>
 <details open>
 
 [[Skill Books|Skill-Books]]
