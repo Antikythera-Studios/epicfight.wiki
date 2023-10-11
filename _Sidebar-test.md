@@ -5,11 +5,7 @@
 <details open>
 <summary>Guides</summary>
 <details open>
-[[Other solutions for 3D armor glitches|Other solutions for 3D armor glitches]] <br>
-[[Blender Basics and Tips and Tricks|Blender Basics and Tips and Tricks]]
-</details>
-[[Custom entity datapack|Custom-entity-datapack]] <br>
-[[Custom Weapon/Armor datapack|Custom-Weapon-Armor-datapack]] <br>
+
 [[Skill Books|Skill-Books]]
 </details>
 
