@@ -1,1 +1,0 @@
-**Moved page to - https://epicfight-docs.readthedocs.io/en/latest/**
